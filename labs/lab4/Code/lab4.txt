@@ -1,0 +1,34 @@
+Part B-VG.
+Original performance: Invictus by William Ernest Henley, read by RedFrost Motivation
+https://www.youtube.com/watch?v=yCnV3QxGiII
+
+The last two lines are read again with the hopeful style, then a third time in Chinese.
+
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="en-US">
+  <voice name="en-US-ChristopherNeural">
+    <prosody rate="-30%" pitch="-12%" volume="medium">
+      Out of the night <break time="250ms"/> that covers me,<break time="400ms"/>
+      Black <break time="100ms"/> as the Pit <break time="250ms"/> from pole to pole,<break time="450ms"/>
+      I thank <break time="100ms"/> whatever gods may be<break time="400ms"/>
+      For my unconquerable <emphasis level="reduced"> soul </emphasis>.<break time="150ms"/>
+      <prosody rate="+5%" volume="loud">
+        I <break time="100ms"/> am  <emphasis level="strong">  the master <emphasis level="none"> of </emphasis> my fate.</emphasis> <break time="100ms"/>
+        I <break time="100ms"/> am <emphasis level="strong"> the captain <emphasis level="none">of </emphasis> my soul.</emphasis>
+      </prosody>
+    </prosody>
+  </voice>
+  <voice name="en-US-GuyNeural">
+    <mstts:express-as style="hopeful">
+      <prosody rate="+5%" volume="loud">
+        I <break time="100ms"/> am  <emphasis level="strong">  the master <emphasis level="none"> of </emphasis> my fate.</emphasis> <break time="100ms"/>
+        I <break time="100ms"/> am <emphasis level="strong"> the captain <emphasis level="none">of </emphasis> my soul.</emphasis>
+      </prosody>
+    </mstts:express-as>
+  </voice>
+  <voice name="zh-CN-YunxiNeural" xml:lang="zh-CN">
+    <prosody rate="-10%" volume="loud">
+      我是我命运的主宰。<break time="300ms"/>
+      我是我灵魂的统帅。
+    </prosody>
+  </voice>
+</speak>
