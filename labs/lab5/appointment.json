@@ -1,0 +1,489 @@
+{
+    "projectFileVersion": "2025-05-15-preview",
+    "stringIndexType": "Utf16CodeUnit",
+    "metadata": {
+        "projectKind": "Conversation",
+        "settings": {
+            "confidenceThreshold": 0,
+            "normalizeCasing": false,
+            "augmentDiacritics": false
+        },
+        "projectName": "appointment",
+        "multilingual": false,
+        "description": "",
+        "language": "en-us"
+    },
+    "assets": {
+        "projectKind": "Conversation",
+        "intents": [
+            {
+                "category": "None",
+                "description": "Used when the user's input doesn't match any known intent or is out of scope."
+            },
+            {
+                "category": "CreateMeeting"
+            },
+            {
+                "category": "WhoIs"
+            }
+        ],
+        "entities": [
+            {
+                "category": "person",
+                "compositionSetting": "combineComponents"
+            },
+            {
+                "category": "day",
+                "compositionSetting": "combineComponents"
+            },
+            {
+                "category": "time",
+                "compositionSetting": "combineComponents"
+            },
+            {
+                "category": "meetingTitle",
+                "compositionSetting": "combineComponents"
+            },
+            {
+                "category": "yesNo",
+                "compositionSetting": "combineComponents"
+            }
+        ],
+        "utterances": [
+            {
+                "text": "That's wrong.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "yesNo",
+                        "offset": 7,
+                        "length": 5
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Nope.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "yesNo",
+                        "offset": 0,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "No, not the whole day.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "yesNo",
+                        "offset": 0,
+                        "length": 2
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "No.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "yesNo",
+                        "offset": 0,
+                        "length": 2
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Correct.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "yesNo",
+                        "offset": 0,
+                        "length": 7
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Yeah, that works.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "yesNo",
+                        "offset": 0,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Yes, the whole day.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "yesNo",
+                        "offset": 0,
+                        "length": 3
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Yes.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "yesNo",
+                        "offset": 0,
+                        "length": 3
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Ada Lovelace rings a bell. What did she do?",
+                "language": "en-us",
+                "intent": "WhoIs",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 0,
+                        "length": 12
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Can you tell me a little about David Attenborough?",
+                "language": "en-us",
+                "intent": "WhoIs",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 31,
+                        "length": 18
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Remind me who Frida Kahlo was.",
+                "language": "en-us",
+                "intent": "WhoIs",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 14,
+                        "length": 11
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Give me a short biography of Nelson Mandela.",
+                "language": "en-us",
+                "intent": "WhoIs",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 29,
+                        "length": 14
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What made Marie Curie famous?",
+                "language": "en-us",
+                "intent": "WhoIs",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 10,
+                        "length": 11
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I keep hearing the name Lionel Messi. Who is he?",
+                "language": "en-us",
+                "intent": "WhoIs",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 24,
+                        "length": 12
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Who was Jane Austen?",
+                "language": "en-us",
+                "intent": "WhoIs",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 8,
+                        "length": 11
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What is Serena Williams known for?",
+                "language": "en-us",
+                "intent": "WhoIs",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 8,
+                        "length": 15
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Tell me about Albert Einstein.",
+                "language": "en-us",
+                "intent": "WhoIs",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 14,
+                        "length": 15
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Who is Taylor Swift?",
+                "language": "en-us",
+                "intent": "WhoIs",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 7,
+                        "length": 12
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Can you arrange a meeting for Sam and me next week?",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 30,
+                        "length": 3
+                    },
+                    {
+                        "category": "day",
+                        "offset": 41,
+                        "length": 9
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Book half an hour with Vlad tomorrow morning.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 23,
+                        "length": 4
+                    },
+                    {
+                        "category": "day",
+                        "offset": 28,
+                        "length": 8
+                    },
+                    {
+                        "category": "time",
+                        "offset": 37,
+                        "length": 7
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Reserve thirty minutes this afternoon for our project kickoff.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "time",
+                        "offset": 23,
+                        "length": 14
+                    },
+                    {
+                        "category": "meetingTitle",
+                        "offset": 46,
+                        "length": 15
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Pencil in a catch-up with Nora before noon.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "meetingTitle",
+                        "offset": 12,
+                        "length": 8
+                    },
+                    {
+                        "category": "person",
+                        "offset": 26,
+                        "length": 4
+                    },
+                    {
+                        "category": "time",
+                        "offset": 31,
+                        "length": 11
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Send Leo a calendar invite for Wednesday at ten.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 5,
+                        "length": 3
+                    },
+                    {
+                        "category": "day",
+                        "offset": 31,
+                        "length": 9
+                    },
+                    {
+                        "category": "time",
+                        "offset": 44,
+                        "length": 3
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Let’s get the design team together on Thursday.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "meetingTitle",
+                        "offset": 14,
+                        "length": 11
+                    },
+                    {
+                        "category": "day",
+                        "offset": 38,
+                        "length": 8
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Set up a call with Alex after lunch.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 19,
+                        "length": 4
+                    },
+                    {
+                        "category": "time",
+                        "offset": 24,
+                        "length": 11
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I need to meet with Priya at two on Tuesday.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 20,
+                        "length": 5
+                    },
+                    {
+                        "category": "time",
+                        "offset": 29,
+                        "length": 3
+                    },
+                    {
+                        "category": "day",
+                        "offset": 36,
+                        "length": 7
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Put a team check-in on my calendar for Friday.",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "meetingTitle",
+                        "offset": 6,
+                        "length": 13
+                    },
+                    {
+                        "category": "day",
+                        "offset": 39,
+                        "length": 6
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Could you schedule a meeting with Maya on Monday?",
+                "language": "en-us",
+                "intent": "CreateMeeting",
+                "entities": [
+                    {
+                        "category": "person",
+                        "offset": 34,
+                        "length": 4
+                    },
+                    {
+                        "category": "day",
+                        "offset": 42,
+                        "length": 6
+                    }
+                ],
+                "dataset": "Train"
+            }
+        ]
+    }
+}
